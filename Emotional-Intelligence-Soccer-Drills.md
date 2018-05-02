@@ -1,0 +1,1 @@
+To collaborate effectively...![](https://darensilberman.files.wordpress.com/2018/05/16690780735_30ba9fa847_b.jpg)
